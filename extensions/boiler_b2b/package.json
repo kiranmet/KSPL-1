@@ -1,0 +1,8 @@
+{
+    "name": "boiler_b2b",
+    "version": "1.0.0",
+    "description": "B2B Extension for Industrial Boiler Parts",
+    "main": "index.js",
+    "author": "Evershop User",
+    "license": "ISC"
+}

@@ -1,0 +1,21 @@
+extend type Query {
+  adminQuotes(filters: [FilterInput]): QuoteRequestCollection
+  adminQuote(id: Int!): QuoteRequest
+}
+
+extend type Mutation {
+  updateQuote(id: Int!, items: [QuoteItemInput], status: String): QuoteRequest
+  emailQuote(id: Int!): Boolean
+}
+
+type QuoteRequestCollection {
+  items: [QuoteRequest]
+  total: Int
+  currentFilters: [Filter]
+}
+
+input QuoteItemInput {
+  quoteItemId: Int!
+  adminPrice: String
+  qty: Int
+}

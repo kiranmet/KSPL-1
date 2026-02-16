@@ -1,0 +1,17 @@
+extend type Product {
+  isIbr: Boolean
+  materialGrade: String
+  industrialSpecs: String
+}
+
+extend input CreateProductInput {
+  isIbr: Boolean
+  materialGrade: String
+  industrialSpecs: String
+}
+
+extend input UpdateProductInput {
+  isIbr: Boolean
+  materialGrade: String
+  industrialSpecs: String
+}

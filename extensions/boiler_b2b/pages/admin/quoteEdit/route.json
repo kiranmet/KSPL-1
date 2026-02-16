@@ -1,0 +1,7 @@
+{
+    "methods": [
+        "GET"
+    ],
+    "path": "/admin/quotes/edit/:id",
+    "id": "quoteEdit"
+}

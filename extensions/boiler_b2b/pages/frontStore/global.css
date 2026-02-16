@@ -1,0 +1,14 @@
+.price, 
+.product-price, 
+.cart-total,
+.grand-total,
+.mini-cart-total,
+.mini-cart-subtotal {
+    display: none !important;
+}
+
+/* Optional: Add styles for Quote Request buttons if needed later */
+.quote-request-btn {
+    background-color: #007bff;
+    color: white;
+}

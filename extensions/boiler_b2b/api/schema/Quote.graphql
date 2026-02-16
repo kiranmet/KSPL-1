@@ -1,0 +1,25 @@
+type QuoteItem {
+  quoteItemId: Int!
+  productId: Int!
+  qty: Int!
+  adminPrice: String
+}
+
+type QuoteRequest {
+  quoteRequestId: Int!
+  customerId: Int
+  status: String!
+  notes: String
+  createdAt: Date!
+  items: [QuoteItem]
+}
+
+extend type Mutation {
+  submitQuoteRequest(
+    cartId: String!,
+    companyName: String,
+    gstNumber: String,
+    contactPerson: String,
+    deliveryLocation: String
+  ): QuoteRequest
+}
